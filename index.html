@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
@@ -64,11 +64,13 @@
       <div class="container">
         <h2 id="titulo-trabalhos">Trabalhos jornalísticos</h2>
         <!-- Para adicionar um trabalho, duplique um article e atualize seus dados. -->
-        <div class="work-grid">
+        <section class="work-group" aria-labelledby="grupo-jogada">
+          <h3 class="work-group-title" id="grupo-jogada">Jogada da Semana</h3>
+          <div class="work-grid">
           <article class="card">
             <div class="media">
               <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img src="./assets/images/trabalho-1.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura original do programa Jogada da Semana">
+              <img src="assets/images/jogada-da-semana.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura original do programa Jogada da Semana">
             </div>
             <div class="card-body">
               <p class="category">Jornalismo esportivo | Audiovisual</p>
@@ -81,33 +83,7 @@
           <article class="card">
             <div class="media">
               <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img src="./assets/images/trabalho-2.jpeg" width="1600" height="1200" loading="lazy" decoding="async" alt="Interior da Igreja Nossa Senhora da Saúde, com pinturas nas paredes e altar ornamentado">
-            </div>
-            <div class="card-body">
-              <p class="category">Reportagem</p>
-              <h3 id="igreja">Templos Religiosos – Igreja Nossa Senhora da Saúde</h3>
-              <p>Produção jornalística sobre a Igreja Nossa Senhora da Saúde, na Vila Mariana, em São Paulo.</p>
-              <a class="button button-outline" href="https://jornalismosp.espm.edu.br/templos-religiosos-igreja-nossa-senhora-da-saude/" target="_blank" rel="noopener noreferrer" aria-labelledby="link-igreja igreja nova-aba" id="link-igreja">Acessar trabalho</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="media">
-              <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img class="cover-expocom" src="./assets/images/trabalho-3.png" width="711" height="528" loading="lazy" decoding="async" alt="Cinco pessoas posam com o troféu da Expocom no Intercom Sudeste 2025">
-            </div>
-            <div class="card-body">
-              <p class="category">Jornalismo institucional</p>
-              <h3 id="expocom">Jornalismo conquista três prêmios na Expocom Sudeste 2025</h3>
-              <p>Conteúdo jornalístico sobre o reconhecimento dos trabalhos desenvolvidos por estudantes de Jornalismo da ESPM.</p>
-              <a class="button button-outline" href="https://jornalismosp.espm.edu.br/jornalismo-conquista-tres-premios-na-expocom-sudeste-2025/" target="_blank" rel="noopener noreferrer" aria-labelledby="link-expocom expocom nova-aba" id="link-expocom">Acessar trabalho</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="media">
-              <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img src="./assets/images/trabalho-4.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura do episódio do Jogada da Semana">
+              <img src="assets/images/jogada-corinthians-flamengo.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura do episódio do Jogada da Semana">
             </div>
             <div class="card-body">
               <p class="category">Jornalismo esportivo | Audiovisual</p>
@@ -120,7 +96,7 @@
           <article class="card">
             <div class="media">
               <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img src="./assets/images/trabalho-5.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura do episódio do Jogada da Semana">
+              <img src="assets/images/jogada-palmeiras-tetra.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura do episódio do Jogada da Semana">
             </div>
             <div class="card-body">
               <p class="category">Jornalismo esportivo | Audiovisual</p>
@@ -133,33 +109,7 @@
           <article class="card">
             <div class="media">
               <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img src="./assets/images/trabalho-6.png" width="828" height="606" loading="lazy" decoding="async" alt="Dois cães na água do mar">
-            </div>
-            <div class="card-body">
-              <p class="category">Reportagem</p>
-              <h3 id="pets-e-animais-silvestres">Pets e animais silvestres mobilizam redes sociais</h3>
-              <p>Reportagem sobre a popularidade dos perfis de animais nas redes sociais, do cão do perfil CaraPretaCaramelo à ursa polar Nur.</p>
-              <a class="button button-outline" href="https://jornalismosp.espm.edu.br/pets-e-animais-silvestres-sao-mania-nas-redes/" target="_blank" rel="noopener noreferrer" aria-labelledby="link-pets-e-animais-silvestres pets-e-animais-silvestres nova-aba" id="link-pets-e-animais-silvestres">Acessar trabalho</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="media">
-              <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img class="cover-carnaval" src="./assets/images/trabalho-7.png" width="367" height="516" loading="lazy" decoding="async" alt="Duas entrevistadas na sala da Atlética da ESPM-SP">
-            </div>
-            <div class="card-body">
-              <p class="category">Reportagem</p>
-              <h3 id="alcool-e-drogas-no-carnaval">Perigo no consumo de álcool e drogas durante o carnaval</h3>
-              <p>Reportagem sobre os riscos do consumo de álcool e outras drogas no Carnaval, com relatos de foliãs e a avaliação de uma profissional de saúde.</p>
-              <a class="button button-outline" href="https://jornalismosp.espm.edu.br/perigo-no-consumo-de-alcool-e-drogas-durante-o-carnaval/" target="_blank" rel="noopener noreferrer" aria-labelledby="link-alcool-e-drogas-no-carnaval alcool-e-drogas-no-carnaval nova-aba" id="link-alcool-e-drogas-no-carnaval">Acessar trabalho</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="media">
-              <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img src="./assets/images/trabalho-8.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura do episódio do Jogada da Semana">
+              <img src="assets/images/jogada-palmeiras-vasco.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura do episódio do Jogada da Semana">
             </div>
             <div class="card-body">
               <p class="category">Jornalismo esportivo | Audiovisual</p>
@@ -172,7 +122,7 @@
           <article class="card">
             <div class="media">
               <span class="placeholder" hidden>Imagem de capa indisponível</span>
-              <img src="./assets/images/trabalho-9.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura do episódio do Jogada da Semana">
+              <img src="assets/images/jogada-oitavas-libertadores.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Miniatura do episódio do Jogada da Semana">
             </div>
             <div class="card-body">
               <p class="category">Jornalismo esportivo | Audiovisual</p>
@@ -181,7 +131,64 @@
               <a class="button button-outline" href="https://www.youtube.com/watch?v=2n2MunyeYn4" target="_blank" rel="noopener noreferrer" aria-labelledby="link-jogada-oitavas-libertadores jogada-oitavas-libertadores nova-aba" id="link-jogada-oitavas-libertadores">Acessar trabalho</a>
             </div>
           </article>
-        </div>
+          </div>
+        </section>
+        <section class="work-group" aria-labelledby="grupo-materias">
+          <h3 class="work-group-title" id="grupo-materias">Matérias jornalísticas</h3>
+          <div class="work-grid">
+          <article class="card">
+            <div class="media">
+              <span class="placeholder" hidden>Imagem de capa indisponível</span>
+              <img src="assets/images/igreja-nossa-senhora-da-saude.jpeg" width="1600" height="1200" loading="lazy" decoding="async" alt="Interior da Igreja Nossa Senhora da Saúde, com pinturas nas paredes e altar ornamentado">
+            </div>
+            <div class="card-body">
+              <p class="category">Reportagem</p>
+              <h3 id="igreja">Templos Religiosos – Igreja Nossa Senhora da Saúde</h3>
+              <p>Produção jornalística sobre a Igreja Nossa Senhora da Saúde, na Vila Mariana, em São Paulo.</p>
+              <a class="button button-outline" href="https://jornalismosp.espm.edu.br/templos-religiosos-igreja-nossa-senhora-da-saude/" target="_blank" rel="noopener noreferrer" aria-labelledby="link-igreja igreja nova-aba" id="link-igreja">Acessar trabalho</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="media">
+              <span class="placeholder" hidden>Imagem de capa indisponível</span>
+              <img class="cover-expocom" src="assets/images/expocom-2025.png" width="711" height="528" loading="lazy" decoding="async" alt="Cinco pessoas posam com o troféu da Expocom no Intercom Sudeste 2025">
+            </div>
+            <div class="card-body">
+              <p class="category">Jornalismo institucional</p>
+              <h3 id="expocom">Jornalismo conquista três prêmios na Expocom Sudeste 2025</h3>
+              <p>Conteúdo jornalístico sobre o reconhecimento dos trabalhos desenvolvidos por estudantes de Jornalismo da ESPM.</p>
+              <a class="button button-outline" href="https://jornalismosp.espm.edu.br/jornalismo-conquista-tres-premios-na-expocom-sudeste-2025/" target="_blank" rel="noopener noreferrer" aria-labelledby="link-expocom expocom nova-aba" id="link-expocom">Acessar trabalho</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="media">
+              <span class="placeholder" hidden>Imagem de capa indisponível</span>
+              <img src="assets/images/pets-e-animais-silvestres.png" width="828" height="606" loading="lazy" decoding="async" alt="Dois cães na água do mar">
+            </div>
+            <div class="card-body">
+              <p class="category">Reportagem</p>
+              <h3 id="pets-e-animais-silvestres">Pets e animais silvestres mobilizam redes sociais</h3>
+              <p>Reportagem sobre a popularidade dos perfis de animais nas redes sociais, do cão do perfil CaraPretaCaramelo à ursa polar Nur.</p>
+              <a class="button button-outline" href="https://jornalismosp.espm.edu.br/pets-e-animais-silvestres-sao-mania-nas-redes/" target="_blank" rel="noopener noreferrer" aria-labelledby="link-pets-e-animais-silvestres pets-e-animais-silvestres nova-aba" id="link-pets-e-animais-silvestres">Acessar trabalho</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="media">
+              <span class="placeholder" hidden>Imagem de capa indisponível</span>
+              <img class="cover-carnaval" src="assets/images/alcool-e-drogas-no-carnaval.png" width="367" height="516" loading="lazy" decoding="async" alt="Duas entrevistadas na sala da Atlética da ESPM-SP">
+            </div>
+            <div class="card-body">
+              <p class="category">Reportagem</p>
+              <h3 id="alcool-e-drogas-no-carnaval">Perigo no consumo de álcool e drogas durante o carnaval</h3>
+              <p>Reportagem sobre os riscos do consumo de álcool e outras drogas no Carnaval, com relatos de foliãs e a avaliação de uma profissional de saúde.</p>
+              <a class="button button-outline" href="https://jornalismosp.espm.edu.br/perigo-no-consumo-de-alcool-e-drogas-durante-o-carnaval/" target="_blank" rel="noopener noreferrer" aria-labelledby="link-alcool-e-drogas-no-carnaval alcool-e-drogas-no-carnaval nova-aba" id="link-alcool-e-drogas-no-carnaval">Acessar trabalho</a>
+            </div>
+          </article>
+          </div>
+        </section>
         <span id="nova-aba" hidden>Abre em uma nova aba</span>
       </div>
     </section>
